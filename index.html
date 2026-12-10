@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=no">
+<title>Boda Celia y Jorge</title>
+<meta name="description" content="Nos casamos el 17 de julio de 2027 en Plasencia. Aquí tenéis toda la información y el formulario para confirmar vuestra asistencia.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Celia &amp; Jorge · 17.07.2027">
+<meta property="og:description" content="Nos casamos en Plasencia. Toda la información y la confirmación de asistencia.">
+<meta property="og:url" content="https://bodaceliayjorge17.github.io/">
+<meta property="og:image" content="https://bodaceliayjorge17.github.io/thumb.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#25170b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tierna y elegante, mucho aire, frases cortas; pensada también para abuelos.
+   IDEA: una invitación que se va desplegando al bajar, como abrir un sobre por partes.
+   PICTURE: la foto de Roma a pantalla completa, con los nombres escritos encima.
+   COLOUR/TYPE: ocre de las fachadas romanas + azul del coche + tinta cálida, fondos claros; Gloock + Figtree.
+   LAYOUT: una columna central, tarjetas grandes que se tocan para abrir, botones de 56px. */
+:root{color-scheme:light;--bg:#fffdf9;--ink:#2b231d;--soft:#6b5d51;--ocre:#c9832e;--ocreBg:#fbf3e6;--azul:#5f82ad;--card:#fff;--line:#eadfce}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h2{font:400 clamp(32px,6vw,48px)/1.05 Gloock,Georgia,serif;margin:0 0 .4em;text-wrap:balance}
+.band{padding:clamp(100px,18vw,170px) max(5vw,18px);min-height:88svh;display:flex;flex-direction:column;justify-content:center}.wrap{max-width:680px;margin:0 auto;width:100%}
+.kick{color:var(--ocre);font-weight:600;margin:0 0 .3em}
+.rv{opacity:0;transform:translateY(60px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1),clip-path 1.1s cubic-bezier(.2,.7,.2,1)}.rv.on{opacity:1;transform:none}
+.rv.izq{transform:translateX(-70px)}.rv.der{transform:translateX(70px)}.rv.zoom{transform:scale(.85)}.rv.on.izq,.rv.on.der,.rv.on.zoom{transform:none}
+.rv.wipe{clip-path:inset(0 0 100% 0);transform:none;transition-delay:.35s}.rv.wipe.on{clip-path:inset(0)}
+.rv{transition-property:opacity,transform,clip-path,filter}
+.rv.fx-blur{transform:scale(1.04);filter:blur(14px)}.rv.fx-blur.on{filter:none;transform:none}
+.rv.fx-drop{transform:translateY(-70px)}
+.rv.fx-flip{transform:perspective(900px) rotateX(28deg) translateY(30px);transform-origin:50% 0}
+.rv.fx-pop{transform:scale(.6)}.rv.fx-pop.on{transform:none;transition-timing-function:cubic-bezier(.3,1.5,.5,1)}
+.rv.fx-side{transform:translateX(-90px) rotate(-3deg)}
+.rv.on{filter:none}.rv.on.fx-drop,.rv.on.fx-flip,.rv.on.fx-side,.rv.on.fx-pop,.rv.on.fx-blur{transform:none}
+button,a.btn{font:600 17px Figtree,sans-serif;min-height:56px;border-radius:999px;cursor:pointer}
+:focus-visible{outline:3px solid var(--azul);outline-offset:3px}
+.note{font-size:15px;color:var(--soft)}
+a.btn{display:inline-flex;align-items:center;gap:8px;padding:0 24px;text-decoration:none;background:var(--azul);color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none;clip-path:none}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;justify-items:center;text-align:center;color:#fff;overflow:hidden;padding:0 20px 92px}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:32% 30%;transform:scale(1.08);animation:zoom 9s ease-out forwards}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,14,5,0) 30%,rgba(25,14,5,.45) 55%,rgba(25,14,5,.85) 100%)}
+.hero .in{position:relative;z-index:1;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero .in>*{opacity:0;animation:up 1.1s cubic-bezier(.2,.7,.2,1) forwards}.hero .in>:nth-child(1){animation-delay:.3s}.hero .in>:nth-child(2){animation-delay:.6s}.hero .in>:nth-child(3){animation-delay:1s}.hero .in>:nth-child(4){animation-delay:1.25s}.hero .in>:nth-child(5){animation-delay:1.6s}.hero .in>:nth-child(6){animation-delay:2s}
+.desliza{display:inline-grid;justify-items:center;gap:6px;margin-top:20px;color:#fff;text-decoration:none;font:600 18px Figtree,sans-serif;letter-spacing:.01em}
+.desliza span{width:22px;height:22px;border-right:3px solid #f4c78a;border-bottom:3px solid #f4c78a;transform:rotate(45deg);animation:baja 1.5s ease-in-out infinite}
+@keyframes baja{0%,100%{transform:translateY(-4px) rotate(45deg);opacity:.6}50%{transform:translateY(6px) rotate(45deg);opacity:1}}
+.hero .tabs{position:absolute;top:14px;left:0;right:0;z-index:2;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:0 12px;opacity:0;animation:fadein 1s .2s forwards}
+.hero .tabs a{display:flex;align-items:center;min-height:40px;padding:0 12px;border:1.5px solid rgba(255,255,255,.9);border-radius:8px;color:#fff;text-decoration:none;font:600 14px Figtree,sans-serif;letter-spacing:.02em;background:rgba(30,18,8,.28);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);text-shadow:none}
+.hero .tabs a:hover,.hero .tabs a:focus-visible{background:var(--ocre);border-color:var(--ocre)}
+button.send{border:0;color:#fff;display:flex;align-items:center}
+a.btn.cta{background:var(--ocre);margin-top:22px;padding:0 30px;font-size:18px;box-shadow:0 10px 26px -10px rgba(0,0,0,.6);text-shadow:none}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}@keyframes fadein{to{opacity:1}}
+.hero p{margin:0;font-size:clamp(17px,2.4vw,20px)}
+.names{font:400 clamp(54px,12vw,112px)/.95 Gloock,Georgia,serif;margin:.1em 0 .12em}
+.names span{font-size:.5em;color:#f4c78a;margin:0 .12em}
+.fecha{font:400 clamp(24px,4vw,32px) Gloock,serif;color:#f4c78a}
+.down{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);z-index:1;color:#fff;text-decoration:none;font-size:15px;display:grid;justify-items:center;gap:6px;white-space:nowrap}
+.down i{width:2px;height:28px;background:#fff;display:block;animation:bob 1.8s ease-in-out infinite;transform-origin:top}
+@media (max-aspect-ratio:4/5){.hero{background:#25170b}.hero img{height:76%;object-position:30% 50%}.hero::after{background:linear-gradient(180deg,rgba(37,23,11,0) 45%,rgba(37,23,11,.7) 66%,#25170b 77%)}}
+@keyframes zoom{to{transform:scale(1)}}@keyframes bob{50%{transform:scaleY(.45)}}
+</style>
+<header class="hero">
+  <img src="portada.jpg" alt="Celia y Jorge en una calle de Roma" fetchpriority="high">
+  <nav class="tabs" aria-label="Ir a">
+    <a href="#plan">Horarios</a><a href="#bus">Bus</a><a href="#alojamiento">Hoteles</a>
+  </nav>
+  <div class="in">
+    <p>Nos casamos</p>
+    <h1 class="names">Celia<span>&amp;</span>Jorge</h1>
+    <p class="fecha">17 · 07 · 2027</p>
+    <p style="margin-top:.3em">Plasencia · Cáceres</p>
+    <p><a class="btn cta" href="#confirmar">Confirmar asistencia</a></p>
+    <p><a class="desliza" href="#nosotros">Desliza para descubrir más<span aria-hidden="true"></span></a></p>
+  </div>
+</header>
+
+<style>
+.cnt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:48px;text-align:center}
+.cnt div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 6px}
+.cnt b{display:block;font:400 clamp(38px,9vw,60px)/1 Gloock,serif;color:var(--ocre)}
+.cnt small{color:var(--soft);font-size:15px}
+</style>
+<section class="band" id="cuenta" data-fx="fx-blur"><div class="wrap rv" style="text-align:center">
+  <p class="kick">Queda muy poco</p>
+  <h2>Nos hace muchísima ilusión compartir este día con vosotros</h2>
+  <p style="color:var(--soft)">Aquí tenéis todo lo que necesitáis saber. Iremos añadiendo información según se acerque la fecha, siempre en este mismo enlace.</p>
+  <div class="cnt" aria-live="polite"><div class="rv zoom"><b id="cd">–</b><small>días</small></div><div class="rv zoom"><b id="ch">–</b><small>horas</small></div><div class="rv zoom"><b id="cm">–</b><small>minutos</small></div></div>
+</div></section>
+
+<style>
+.hist{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:22px -18px 0;padding:0 18px 6px;scrollbar-width:none}
+.hist::-webkit-scrollbar{display:none}
+.cap{flex:0 0 76%;max-width:320px;scroll-snap-align:center;background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.cap .ph{position:relative;overflow:hidden;flex:none;aspect-ratio:1/1;background:var(--ocreBg);display:grid;place-items:center;color:var(--soft);font-size:15px;text-align:center}
+.cap .big{font:400 clamp(36px,10vw,50px)/1 Gloock,serif;color:var(--ocre);display:grid;gap:14px;justify-items:center}
+.cap .big::after{content:"";width:70%;border-top:2px dashed var(--ocre);opacity:.6}
+.cap .ph img{position:absolute;inset:0;}
+.kmb{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:40px 12px 12px;text-align:center;font:400 clamp(34px,10vw,46px)/1 Gloock,serif;color:#fff;background:linear-gradient(180deg,transparent,rgba(30,18,8,.7));text-shadow:0 2px 12px rgba(0,0,0,.4)}
+.cap img{width:100%;height:100%;object-fit:cover}
+.cap .tx{padding:14px 16px 18px;font-size:15px}
+.cap small{color:var(--ocre);font-weight:600;font-size:15px}
+.cap h3{font:400 20px/1.15 Gloock,serif;margin:2px 0 6px}
+.cap p{margin:0}
+.hnav{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:16px}
+.hnav button{width:56px;height:56px;border-radius:50%;border:2px solid var(--line);background:var(--card);color:var(--ink);font-size:22px}
+.dots{display:flex;gap:8px}.dots i{width:9px;height:9px;border-radius:50%;background:var(--line);transition:background .3s,transform .3s}.dots i.on{background:var(--ocre);transform:scale(1.3)}
+</style>
+<section class="band" style="background:var(--ocreBg)" id="nosotros" data-fx="fx-drop"><div class="wrap rv">
+  <p class="kick">Nosotros</p>
+  <h2>Mil kilómetros después</h2>
+  <p style="color:var(--soft);margin:0">Desliza para conocer nuestra historia, etapa a etapa.</p>
+  <div class="hist rv der" id="hist" tabindex="0" aria-label="Nuestra historia"></div>
+  <div class="hnav"><button type="button" id="hp" aria-label="Anterior">‹</button><div class="dots" id="dots"></div><button type="button" id="hn" aria-label="Siguiente">›</button></div>
+</div></section>
+
+<style>
+.plan{background:var(--bg)}
+.st.z-r{margin-left:auto}
+.cn{height:84px;margin:-6px 0;position:relative;list-style:none}
+.cn svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.4,.1,.3,1) .1s}
+.cn.on svg{clip-path:inset(0 0 -10% 0)}
+.cn path{fill:none;stroke:var(--ocre);stroke-width:2.5;stroke-dasharray:2 9;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.cn circle{fill:var(--ocre)}
+.day{font:400 clamp(26px,4.6vw,34px)/1.1 Gloock,serif;margin:110px 0 4px}
+.day small{display:block;font:600 16px Figtree,sans-serif;color:var(--ocre);margin-bottom:4px}
+.tl{list-style:none;margin:34px 0 0;padding:0;position:relative}
+.tl::before{display:none}
+.tl.one::before{display:none}
+.st{position:relative;width:86%;margin:0}
+.dot{position:absolute;z-index:3;left:16px;top:-18px;box-shadow:0 4px 12px -4px rgba(60,35,10,.5);width:40px;height:40px;border-radius:50%;background:var(--ocre);display:grid;place-items:center}
+.dot svg{width:20px;height:20px}
+.z-r .dot{left:auto;right:16px}
+.cardx{width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px 20px;color:var(--ink);display:block;box-shadow:0 6px 20px -14px rgba(60,35,10,.5)}
+.cardx .ilu{display:block;width:calc(100% + 40px);max-width:none;margin:-18px -20px 12px;aspect-ratio:3/2;object-fit:cover;border-radius:22px 22px 0 0}
+.cardx h3{margin:0;font:400 26px/1.15 Gloock,serif}
+.cardx .when{color:var(--ocre);font-weight:600;font-size:16px;margin:0 0 2px}
+.addr{display:inline-flex;align-items:flex-start;gap:6px;color:var(--azul);font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:3px;margin-top:6px;min-height:28px}
+.addr svg{flex:none;width:16px;height:16px;margin-top:3px}
+.cardx:has(.more){cursor:pointer}.addr{margin-bottom:4px}
+.cardx .more{width:100%;background:none;border:0;padding:0;min-height:44px;font:500 15px Figtree,sans-serif;display:flex;justify-content:space-between;align-items:center;color:var(--soft);font-size:15px;margin-top:6px}
+.cardx .more i{font-style:normal;font-size:22px;transition:transform .3s}
+.st.open .more i{transform:rotate(45deg)}
+.st.open .cardx{border-radius:22px 22px 0 0;border-bottom:0;box-shadow:none}
+.det{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}
+.st.open .det{grid-template-rows:1fr}.det>div{overflow:hidden}
+.det .box{padding:6px 20px 20px;background:var(--card);border:1px solid var(--line);border-top:0;border-radius:0 0 22px 22px}
+.det p{margin:0 0 12px}
+.det p,.cap p,.bus p,.viaje small,.story{text-align:justify;hyphens:manual;-webkit-hyphens:manual}
+.bus p{hyphens:manual;-webkit-hyphens:manual;text-align:justify;text-align-last:left}
+#vestimenta .wrap{text-align:center}#vestimenta h2{font-size:clamp(46px,12vw,68px)}#vestimenta .hot b{font-size:30px}
+p,.q .help{text-align:justify;hyphens:manual;-webkit-hyphens:manual}
+[style*="text-align:center"] p,.foot p,#cuenta p,#regalo p,.tel span{text-align:justify;text-align-last:center}
+.hero p,.cnt p,.iban,.dist span{text-align:center;text-align-last:auto}
+.q h3{text-align:justify}
+.hots{grid-auto-rows:1fr}.hotel .l{text-align:left;text-align-last:auto}
+.iban b a,#iban{color:var(--ink)!important;text-decoration:none!important}
+.det .wink{font-size:15px;color:var(--soft);font-style:italic}
+</style>
+<section class="band plan" id="plan"><div class="wrap">
+  <div class="rv"><p class="kick">El plan</p><h2>Así lo vamos a celebrar</h2></div>
+  <h3 class="day rv" id="preboda"><small>Viernes 16 de julio</small>La preboda</h3>
+  <ol class="tl one" id="tl1"></ol>
+  <div class="cn" id="cn0" style="margin-bottom:18px"></div>
+  <h3 class="day rv" id="gran-dia" style="margin-top:0"><small>Sábado 17 de julio</small>Así será el gran día</h3>
+  <ol class="tl" id="tl2"></ol>
+</div></section>
+
+<style>
+.bus{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:24px;margin-top:24px}
+.bus svg{width:86px;height:86px}
+.viaje{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:22px}
+.viaje{gap:0!important}.viaje li.z-l,.viaje li.z-r{width:88%}.viaje li.z-r{margin-left:auto}.viaje .cn{height:56px;background:none;border:0;padding:0;display:block}
+.viaje li{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 18px}
+.viaje span{font:400 20px/1.15 Gloock,serif;color:var(--ocre)}.viaje b{display:block;font-size:18px;line-height:1.35}.viaje small{color:var(--soft);font-size:15px}
+.sub{font:600 18px Figtree,sans-serif;margin:60px 0 0}
+@media(max-width:520px){.bus{grid-template-columns:1fr;text-align:center;justify-items:center}}
+</style>
+<section class="band" id="bus" data-fx="fx-drop" style="background:var(--ocreBg)"><div class="wrap rv">
+  <p class="kick">Sin preocuparos por el coche</p>
+  <h2>Autobuses</h2>
+  <div class="bus rv zoom">
+    <svg viewBox="0 0 86 86" aria-hidden="true"><circle cx="43" cy="43" r="43" fill="var(--ocreBg)"/><rect x="18" y="24" width="50" height="36" rx="8" fill="var(--azul)"/><rect x="23" y="30" width="40" height="13" rx="3" fill="#fff" opacity=".85"/><circle cx="30" cy="62" r="5" fill="var(--ink)"/><circle cx="56" cy="62" r="5" fill="var(--ink)"/><rect x="24" y="49" width="7" height="4" rx="2" fill="#f4c78a"/><rect x="55" y="49" width="7" height="4" rx="2" fill="#f4c78a"/></svg>
+    <div><p style="margin:0">Habrá autobús desde la <b>Catedral de Plasencia</b> hasta el <b>Castillo de la Arguijuela de Abajo</b>. Y para los de <b>Guijo de Granadilla</b>: no os preocupéis, también habrá autobús de ida y vuelta.</p></div>
+  </div>
+  <p class="sub">Ida</p>
+  <ul class="viaje">
+    <li class="rv izq"><span>Desde Guijo</span><div><b>Guijo de Granadilla → Catedral de Plasencia</b><small>Hora y punto de salida: pendiente de confirmación.</small></div></li>
+    <li class="rv izq"><span>Para todos</span><div><b>Catedral de Plasencia → Castillo de la Arguijuela de Abajo</b><small>Al terminar la ceremonia.</small></div></li>
+  </ul>
+  <p class="sub">Vuelta · hasta Guijo de Granadilla</p>
+  <ul class="viaje">
+    <li class="rv izq"><span>Primera vuelta</span><div><b>Alrededor de las 2:30</b><small>Parada en Plasencia y final en Guijo de Granadilla.</small></div></li>
+    <li class="rv izq"><span>Última vuelta</span><div><b>Al terminar la fiesta</b><small>Parada en Plasencia y final en Guijo de Granadilla.</small></div></li>
+  </ul>
+</div></section>
+
+
+
+<style>
+.hot{background:var(--card);border:1px dashed var(--line);border-radius:22px;padding:22px;margin-top:36px}
+.hot b{display:block;font:400 22px Gloock,serif;margin-bottom:4px}
+.iban{margin:26px 0 0}.iban b{font:600 clamp(17px,4.6vw,22px) Figtree,sans-serif;letter-spacing:.04em;word-spacing:.15em;color:var(--ink)}
+.hots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:36px}
+.hots .hotel{padding:16px 14px;display:flex;flex-direction:column}
+.hots .hotel h3{font-size:19px;margin-bottom:6px;text-align:center;text-wrap:balance}.hots .stars{font-size:14px;letter-spacing:1px;margin:0 0 6px;text-align:center}
+.hots .hotel .l{font-size:14px;gap:6px;margin:4px 0}.hots .hotel .l svg{width:15px;height:15px}
+.dist .mi{width:16px;height:16px;color:var(--ocre);flex:none}
+.hots .dist{flex-direction:column;gap:6px;margin-top:auto;padding-top:10px}.hots .dist span{display:flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;font-size:13px;padding:5px 10px;border-radius:12px}
+@media(max-width:340px){.hots{grid-template-columns:1fr}}
+.hots .hotel.rv{transform:perspective(900px) rotateX(28deg) translateY(30px);transform-origin:50% 0}.hots .hotel.rv.on{transform:none}.hots .z-r{margin-left:auto}
+.stars{color:var(--ocre);letter-spacing:2px;font-size:17px;margin:-4px 0 8px}
+.hotel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 22px 20px;box-shadow:0 6px 20px -14px rgba(60,35,10,.5)}
+.hotel h3{font:400 25px/1.15 Gloock,serif;margin:0 0 10px}
+.hotel .l{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:16px}
+.hotel .l svg{flex:none;width:18px;height:18px;margin-top:3px;color:var(--ocre)}
+.hotel a.lk{color:var(--azul);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.dist{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.dist span{background:var(--ocreBg);border-radius:999px;padding:7px 14px;font-size:15px;white-space:nowrap}
+.dist b{color:var(--ocre);font-weight:600}
+</style>
+<section class="band" id="alojamiento" data-fx="fx-flip"><div class="wrap rv">
+  <p class="kick">Para los que venís de fuera</p>
+  <h2>Dónde dormir</h2>
+  <p style="color:var(--soft);margin:0">Os dejamos estas opciones por si os pueden interesar.</p>
+  <div class="hots" id="hots"></div>
+</div></section>
+
+<style>
+#vestimenta{position:relative;overflow:hidden;color:#fff;justify-content:flex-end;min-height:100svh;padding-bottom:clamp(60px,10vw,110px)}
+#vestimenta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;transform:scale(1.08);transition:transform 2.5s ease-out}
+#vestimenta.vis>img{transform:none}
+#vestimenta::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,14,5,0) 35%,rgba(25,14,5,.55) 62%,rgba(25,14,5,.85) 100%)}
+#vestimenta .wrap{position:relative;z-index:1;text-shadow:0 2px 18px rgba(0,0,0,.4)}
+#vestimenta h2{color:#fff;margin-bottom:.1em}
+#vestimenta .et{font:400 clamp(30px,8vw,40px)/1.1 Gloock,serif;color:#f4c78a;margin:0 0 10px}
+#vestimenta .et+p{color:#fff;font-size:18px;margin:0}
+#vestimenta p{text-align:center;text-align-last:center}
+</style>
+<section class="band" id="vestimenta" data-fx="fx-blur">
+  <img src="dresscode.jpg" alt="Una pareja de invitados vestidos de etiqueta" loading="lazy">
+  <div class="wrap rv">
+  <h2>Dress code</h2>
+  <p class="et">Etiqueta</p>
+  <p>Nos encantará veros a todos de punta en blanco.</p>
+</div></section>
+
+<style>
+.rsvpb{background:var(--ocreBg)}
+.rsvp{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(20px,4vw,36px);margin-top:24px;box-shadow:0 14px 40px -26px rgba(60,35,10,.55)}
+.bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden;margin-bottom:22px}.bar i{display:block;height:100%;width:0;background:var(--ocre);transition:width .4s}
+.q{display:block;animation:fade .4s ease}
+@keyframes fade{from{opacity:0;transform:translateX(16px)}}
+.q h3{font:400 clamp(26px,5vw,32px)/1.15 Gloock,serif;margin:0 0 6px}
+.q .help{color:var(--soft);margin:0 0 18px}
+.opts{display:grid;gap:12px}
+.opt{width:100%;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-align:left;padding:0 22px;border-radius:18px;font-size:18px}
+.opt[aria-pressed=true]{border-color:var(--ocre);background:var(--ocreBg)}
+input[type=text],textarea{width:100%;font:17px Figtree,sans-serif;padding:16px 18px;border:2px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink);min-height:56px}
+textarea{min-height:110px;resize:vertical}
+input:focus,textarea:focus{border-color:var(--ocre);outline:none}
+.navb{display:flex;gap:12px;justify-content:space-between;margin-top:22px;flex-wrap:wrap}
+.prim{background:var(--ocre);color:#fff;border:0;padding:0 30px}
+.sec{background:none;border:2px solid var(--line);color:var(--ink);padding:0 24px}
+.sum{list-style:none;padding:0;margin:0 0 18px}.sum li{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.sum span{color:var(--soft)}.sum b{text-align:right;font-weight:600}
+.send{background:var(--ocre)!important;width:100%;justify-content:center;font-size:19px}
+.ok{text-align:center;padding:20px 0}.ok h3{font:400 30px Gloock,serif;margin:0 0 6px;color:var(--ocre)}
+.dl{background:var(--card);border-left:4px solid var(--ocre);border-radius:12px;padding:14px 16px;margin:16px 0 0}
+.extra{margin-top:14px}.extra label{display:block;font-weight:600;margin-bottom:6px}
+.err{color:#c0392b;font-size:15px;min-height:1.2em;margin:8px 0 0}
+</style>
+<section class="band rsvpb" id="confirmar"><div class="wrap">
+  <div class="rv"><p class="kick">Confirma tu asistencia</p><h2>¿Nos acompañas?</h2>
+  <p style="color:var(--soft)">Solo tenéis que responder unas preguntas.</p>
+  <p class="dl">Por favor, confirmad <b>antes del 1 de abril de 2027</b>. Y si podéis, cuanto antes: así podremos ir cerrando todos los preparativos.</p></div>
+  <form class="rsvp rv" id="f" novalidate>
+    <div class="bar"><i id="pb"></i></div>
+    <div id="qs"></div>
+    <p class="err" id="err" role="alert"></p>
+    <div class="navb"><button type="button" class="sec" id="back">Atrás</button><button type="submit" class="prim" id="next">Siguiente</button></div>
+  </form>
+</div></section>
+
+<section class="band" id="regalo" data-fx="fx-pop"><div class="wrap rv" style="text-align:center">
+  <h2>Vuestra presencia es lo más importante.</h2>
+  <p style="color:var(--soft);margin:0">Si además nos queréis ayudar en el inicio de esta nueva etapa, os dejamos nuestro número de cuenta.</p>
+  <p class="iban"><b id="iban" x-apple-data-detectors="false">ES06 2100 3117 4922 0037 3354</b></p>
+</div></section>
+
+<style>
+.foot{text-align:center;background:var(--ocreBg)}
+.foot h2{color:var(--ocre)}
+.tels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:30px}
+.tel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 12px}
+.tel b{display:block;font:400 24px Gloock,serif}.tel span{display:block;color:var(--soft);font-size:15px;margin:2px 0 10px}
+.tel a{display:flex;justify-content:center;min-height:48px;margin-top:8px;padding:0 12px;font-size:16px}
+.tel a.wa2{background:#25a35a}
+@media(max-width:380px){.tels{grid-template-columns:1fr}}
+</style>
+<footer class="band foot" data-fx="fx-side"><div class="wrap rv">
+  <h2>Os queremos y estamos deseando celebrarlo con vosotros</h2>
+  <p style="font:400 26px Gloock,serif;margin:.2em 0">Celia &amp; Jorge</p>
+  <p style="margin:34px 0 0;color:var(--soft)">Si tenéis cualquier duda, escribidnos sin problema.</p>
+  <div class="tels" id="tels"></div>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* CONFIGURACIÓN: pegar aquí la URL de la hoja de Google (Apps Script) y los teléfonos */
+const HOJA='https://script.google.com/macros/s/AKfycbzUqQdHxz34-NrvillREIcC27bxdr4ZCJmdLoOKWcdAQJqCJ7gvUDxcbsRZ-ucjZbNu/exec';
+const TEL=[{n:'Celia',t:'689 932 127'},{n:'Jorge',t:'685 188 688'}];
+const WA_CONF='';
+const W='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round">';
+const ic={copa:W+'<path d="M7 3h10l-1 7a4 4 0 0 1-8 0zM12 14v6M8 21h8"/></svg>',
+anillos:W+'<circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M10 4h4l-2 3z"/></svg>',
+bus:W+'<rect x="4" y="4" width="16" height="13" rx="3"/><path d="M4 11h16M8 20v-3M16 20v-3"/></svg>',
+fiesta:'<svg viewBox="2 0 21 22" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="4" r="2"/><path d="M5 8.5h5l-.6 6.5H5.6z"/><path d="M7.5 8.5l1 2.2 1-2.2" stroke-width="1.2"/><path d="M6.3 15v6M8.7 15v6"/><path d="M5 9.5 3.6 13.5"/><circle cx="16.5" cy="4" r="2"/><path d="M15 7.5h3l3 12h-9z"/><path d="M10 9.2c1.5-.8 3-1.7 5-1.7"/><path d="M18 8l1.6 3.4"/><path d="M12.6 .8v3.4l1.6-.6" stroke-width="1.2"/><circle cx="11.9" cy="4.3" r=".8" fill="#fff" stroke="none"/></svg>'};
+const maps=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const pre=[{i:'copa',ilu:'mirabel.jpg',when:'A partir de las 21:30',t:'Preboda en el Bari',lug:'Bari, Rúa Zapatería 37, Plasencia',dir:'Rúa Zapatería 37, Plasencia',
+  txt:'Para daros la bienvenida a Plasencia, nos vemos en pleno casco histórico, frente al Palacio de Mirabel. Barra libre durante un par de horas, hasta las 23:30 aproximadamente.',q:'Bari Rúa Zapatería 37 Plasencia'}];
+const dia=[
+ {i:'anillos',ilu:'catedral.jpg',when:'17:30',t:'Ceremonia en la Catedral',lug:'Catedral de Plasencia',dir:'Plaza de la Catedral, Plasencia',
+  txt:'Os esperamos un ratito antes para que no os perdáis la llegada de la novia.',q:'Catedral de Plasencia'},
+ {i:'bus',when:'Al terminar la ceremonia',t:'Traslado a Cáceres',lug:'Desde la Catedral de Plasencia hasta el Castillo de la Arguijuela de Abajo',
+  txt:'Habrá autobús desde la Catedral hasta el Castillo. Si vais en coche, son unos 85 km por la A-66 (algo menos de una hora).',
+  wink:'Nota: Perdonad por la distancia. Como diría Jorge: “Eso no se tarda nada”. Y os aseguramos que haremos todo lo posible para que cada kilómetro merezca la pena.',q:'Castillo de la Arguijuela de Abajo Cáceres'},
+ {i:'fiesta',ilu:'castillo.jpg',when:'A partir de las 20:00',t:'Celebración en el Castillo de la Arguijuela de Abajo',lug:'Castillo de la Arguijuela de Abajo, Cáceres',dir:'Junto a la N-630, a unos 14 km de Cáceres',
+  txt:'A las 20:00 empezará el cóctel. Después, cena y fiesta hasta que el cuerpo aguante.',q:'Castillo de la Arguijuela de Abajo Cáceres'}];
+const pin='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
+const card=(p,n)=>`<li class="st rv der"><span class="dot">${ic[p.i]}</span>
+ <div class="cardx">${p.ilu?`<img class="ilu rv wipe" src="${p.ilu}" alt="" loading="lazy">`:''}<p class="when">${p.when}</p><h3>${p.t}</h3>
+ ${p.dir?`<a class="addr" href="${maps(p.q)}" target="_blank" rel="noopener">${pin}${p.dir}</a>`:''}
+ <button class="more" type="button" aria-expanded="false" aria-controls="d${n}">Ver detalles<i aria-hidden="true">+</i></button></div>
+ <div class="det" id="d${n}"><div><div class="box"><p>${p.txt}</p>${p.wink?`<p class="wink">${p.wink}</p>`:''}</div></div></div></li>`;
+$('#tl1').innerHTML=pre.map((p,n)=>card(p,'a'+n)).join('');
+$('#tl2').innerHTML=dia.map((p,n)=>card(p,'b'+n)).join('');
+const curva=(de,a)=>{const x1=de?82:18,x2=a?82:18;return `<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M${x1} 0 C${x1} 55 ${x2} 45 ${x2} 100"/></svg>`};
+function zig(list,start=0){const it=[...list.children];it.forEach((el,i)=>{const r=(i+start)%2===1;el.classList.add(r?'z-r':'z-l');el.classList.remove('izq','der');el.classList.add(r?'der':'izq');
+ if(i<it.length-1){const c=document.createElement(list.tagName==='DIV'?'div':'li');c.className='cn';c.setAttribute('aria-hidden','true');c.innerHTML=curva(r,!r);el.after(c)}})}
+zig($('#tl1'));zig($('#tl2'));$('#cn0').innerHTML=curva(false,false);
+document.querySelectorAll('.cardx').forEach(c=>c.querySelector('.more')&&c.addEventListener('click',e=>{if(e.target.closest('a'))return;const o=c.parentElement.classList.toggle('open');c.querySelector('.more').setAttribute('aria-expanded',o)}));
+
+const H=[
+ {img:'origen.jpg',pos:'45% 30%',big:'1.000 km',t:'El origen.',x:'Todo empezó cuando hacer 1.000 kilómetros solo para pasar la tarde juntos nos parecía lo más normal del mundo.'},
+ {img:'moto.jpg',pos:'50% 58%',t:'Nosotros.',x:'Han sido años de auténtica montaña rusa, aprendizaje y cambios. Siempre de la mano, cuidándonos el uno al otro.'},
+ {img:'seul.jpg',pos:'50% 100%',t:'Juntos en todo.',x:'Desde entonces no hemos parado de hacer la maleta. Nos hemos recorrido medio mundo… y lo mejor es todo lo que nos queda por descubrir.'},
+ {img:'anillo.jpg',pos:'50% 72%',t:'Sí, quiero.',x:'Y nuestra próxima gran parada es Plasencia. El kilómetro cero de una nueva etapa que estamos deseando empezar juntos.'}];
+const hs=$('#hist');
+hs.innerHTML=H.map(h=>`<article class="cap"><div class="ph">${h.img&&h.big?`<span class="kmb">${h.big}</span>`:''}${h.img?`<img src="${h.img}" alt="${h.t}" loading="lazy" style="object-position:${h.pos}">`:`<span class="big">${h.big||''}</span>`}</div><div class="tx"><h3>${h.t}</h3><p>${h.x}</p></div></article>`).join('');
+$('#dots').innerHTML=H.map(()=>'<i></i>').join('');
+const caps=[...hs.children],dts=[...$('#dots').children];let hi=0;
+const go=i=>{hi=Math.max(0,Math.min(caps.length-1,i));hs.scrollTo({left:caps[hi].offsetLeft-hs.offsetLeft-(hs.clientWidth-caps[hi].clientWidth)/2,behavior:'smooth'})};
+const hio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.6){hi=caps.indexOf(e.target);dts.forEach((d,j)=>d.classList.toggle('on',j===hi))}}),{root:hs,threshold:[.6]});
+caps.forEach(c=>hio.observe(c));dts[0].classList.add('on');
+$('#hp').addEventListener('click',()=>go(hi-1));$('#hn').addEventListener('click',()=>go(hi+1));
+hs.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(hi+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(hi-1)}});
+
+const HOT=[
+ {n:'Parador de Plasencia',e:4,dir:'Plaza San Vicente Ferrer, s/n, Plasencia',q:'Parador de Plasencia',tel:'927 425 870',d:[['Preboda','2 min','pie'],['Catedral','7 min','pie']]},
+ {n:'Palacio Carvajal Girón',e:4,dir:'Plaza Ansano, 1, Plasencia',q:'Palacio Carvajal Girón Plasencia',tel:'927 426 326',d:[['Preboda','8 min','pie'],['Catedral','2 min','pie']]},
+ {n:'Hotel Dorma Alfonso VIII',e:4,dir:'Avenida Alfonso VIII, 32, Plasencia',q:'Dorma Alfonso VIII Plasencia',tel:'927 410 250',d:[['Preboda','10 min','pie'],['Catedral','3 min','pie']]},
+ {n:'Hotel Ciudad de Plasencia',e:3,dir:'Calle Goicoechea, 12, Plasencia',q:'Hotel Ciudad de Plasencia Goicoechea 12',tel:'927 427 045',d:[['Preboda','5 min','coche'],['Catedral','5 min','coche']]}];
+const walk='<svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="a pie"><circle cx="13" cy="4" r="2"/><path d="M10 21l2-6 3 3v3M8 12l3-4 3 2 3 2M12 15l-1-4"/></svg>';
+const car='<svg class="mi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-label="en coche"><path d="M5 16V12l2-5h10l2 5v4z"/><circle cx="8" cy="16.5" r="1.7"/><circle cx="16" cy="16.5" r="1.7"/><path d="M5 12h14"/></svg>';
+const tel='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>';
+$('#hots').innerHTML=HOT.map(h=>`<article class="hotel rv"><h3>${h.n}</h3><p class="stars" aria-label="${h.e} estrellas">${'★'.repeat(h.e)}</p>
+ <p class="l">${pin}<a class="lk" href="${maps(h.q)}" target="_blank" rel="noopener">${h.dir}</a></p>
+ <p class="l">${tel}<a class="lk" href="tel:+34${h.tel.replace(/ /g,'')}">${h.tel}</a></p>
+ <div class="dist">${h.d.map(x=>`<span>${x[0]} · <b>${x[1]}</b>${x[2]==='pie'?walk:car}</span>`).join('')}</div></article>`).join('');
+$('#tels').innerHTML=TEL.map(x=>{const d=x.t.replace(/\D/g,''),w=d.length===9?'34'+d:d;
+ return `<div class="tel rv zoom"><b>${x.n}</b>${d?`<span>${esc(x.t)}</span><a class="btn wa2" href="https://wa.me/${w}" target="_blank" rel="noopener">WhatsApp</a>`:'<span>Teléfono próximamente</span>'}</div>`}).join('');
+document.querySelectorAll('.wrap.rv').forEach(w=>{w.classList.remove('rv');const fx=w.closest('[data-fx]')?.dataset.fx;[...w.children].forEach(c=>{c.classList.add('rv');if(fx&&!/izq|der|zoom|wipe|hots|hist/.test(c.className))c.classList.add(fx)})});
+document.querySelectorAll('.viaje').forEach(v=>zig(v));
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');o.disconnect()}}),{threshold:.2}).observe($('#vestimenta'));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');e.target.querySelectorAll('.wipe').forEach(w=>w.classList.add('on'));io.unobserve(e.target)}}),{threshold:.2,rootMargin:'0px 0px -25% 0px'});
+document.querySelectorAll('.cn').forEach(c=>io.observe(c));
+document.querySelectorAll('.tabs a,.cta,.desliza').forEach(a=>a.addEventListener('click',e=>{const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}));
+document.querySelectorAll('.rv:not(.wipe)').forEach(el=>{const sib=[...el.parentElement.children].filter(c=>c.classList.contains('rv'));const i=sib.indexOf(el);if(i>0)el.style.transitionDelay=Math.min(i*.12,.5)+'s';io.observe(el)});
+
+const boda=new Date(2027,6,17,17,30,0);
+const tick=()=>{const ms=Math.max(0,boda-new Date());
+ $('#cd').textContent=Math.floor(ms/864e5);$('#ch').textContent=Math.floor(ms/36e5)%24;$('#cm').textContent=Math.floor(ms/6e4)%60};
+tick();setInterval(tick,30000);
+
+const SI=a=>a.asiste===0;
+const Q=[
+ {k:'nombre',t:'¿Cómo te llamas?',h:'Tu nombre y tus dos apellidos. Si venís en pareja, basta con que lo rellene uno de los dos.',type:'text',ph:'Ej.: Ana García López'},
+ {k:'asiste',t:'¿Vendrás a la boda?',type:'opt',o:['¡Sí, allí estaré!','No podré ir, lo siento']},
+ {k:'acomp',t:'¿Vienes solo o acompañado?',type:'opt',o:['Vengo solo/a','Vengo con acompañante'],skip:a=>!SI(a),
+  extra:{on:1,k:'acompNombre',l:'Nombre y dos apellidos de tu acompañante',ph:'Ej.: Luis Pérez Sánchez'}},
+ {k:'preboda',t:{s:'¿Vendrás a la preboda en el Bari?',p:'¿Vendréis a la preboda en el Bari?'},h:'Viernes 16 de julio, a partir de las 21:30, en Plasencia.',type:'opt',o:['Sí','No'],skip:a=>!SI(a)},
+ {k:'busCat',t:{s:'¿Cogerás el autobús de la Catedral al Castillo?',p:'¿Cogeréis el autobús de la Catedral al Castillo?'},h:'Sale de la Catedral de Plasencia al terminar la ceremonia.',type:'opt',
+  o:{s:['Sí, cogeré el autobús','No, iré en coche'],p:['Sí, cogeremos el autobús','No, iremos en coche']},skip:a=>!SI(a)},
+ {k:'busGuijo',t:{s:'Si vienes desde Guijo de Granadilla, ¿necesitas autobús?',p:'Si venís desde Guijo de Granadilla, ¿necesitáis autobús?'},h:'Ida a la Catedral y vuelta con parada en Plasencia.',type:'opt',
+  o:{s:['Sí, necesito autobús desde Guijo','No vengo desde Guijo / no lo necesito'],p:['Sí, necesitamos autobús desde Guijo','No venimos desde Guijo / no lo necesitamos']},skip:a=>!SI(a)},
+ {k:'busVuelta',t:{s:'¿En qué autobús crees que volverás?',p:'¿En qué autobús creéis que volveréis?'},h:'Es orientativo, para saber cuánta gente irá en cada uno. Los dos paran en Plasencia.',type:'opt',
+  o:{s:['En la primera vuelta (sobre las 2:30)','En la última vuelta (al terminar la fiesta)','No volveré en autobús'],p:['En la primera vuelta (sobre las 2:30)','En la última vuelta (al terminar la fiesta)','No volveremos en autobús']},skip:a=>!SI(a)},
+ {k:'veg',t:{s:'¿Necesitas menú vegetariano o vegano?',p:'¿Necesitáis menú vegetariano o vegano?'},h:{s:'',p:'Si es solo para uno de los dos, contádnoslo en el mensaje del final.'},type:'opt',o:['Vegetariano','Vegano','No'],skip:a=>!SI(a)},
+ {k:'alergias',t:{s:'¿Tienes alguna alergia o intolerancia?',p:'¿Tenéis alguna alergia o intolerancia?'},h:{s:'Si no tienes ninguna, déjalo en blanco.',p:'Indicad de quién de los dos es. Si no hay ninguna, dejadlo en blanco.'},type:'area',
+  ph:{s:'Ej.: celíaca, sin marisco…',p:'Ej.: Ana, celíaca; Luis, sin marisco…'},skip:a=>!SI(a)},
+ {k:'cancion',t:'¿Qué canción no puede faltar en la fiesta?',h:'Opcional.',type:'text',ph:'Canción y artista',skip:a=>!SI(a)},
+ {k:'postal',t:{s:'¿Nos dejas una dirección postal?',p:'¿Nos dejáis una dirección postal?'},h:{s:'Por si no llegamos a vernos antes, para enviarte la invitación. Opcional.',p:'Por si no llegamos a vernos antes, para enviaros la invitación. Opcional.'},type:'area',ph:'Calle, número, piso, código postal y localidad'},
+ {k:'msg',t:{s:'¿Quieres decirnos algo más?',p:'¿Queréis decirnos algo más?'},h:'Opcional.',type:'area',ph:'Escribe aquí'},
+ {k:'fin',t:'Revisa y envía',type:'sum'}];
+const PL=()=>A.asiste===0&&A.acomp===1;
+const V=x=>x&&typeof x==='object'&&!Array.isArray(x)&&'s' in x?(PL()?x.p:x.s):x;
+const R=q=>Object.assign({},q,{t:V(q.t),h:V(q.h),o:V(q.o),ph:V(q.ph)});
+const A={};let cur=0;const qs=$('#qs');
+const vis=()=>Q.filter(q=>!(q.skip&&q.skip(A))).map(R);
+const val=q=>q.type==='opt'?(A[q.k]!=null?q.o[A[q.k]]+(q.extra&&A[q.k]===q.extra.on&&A[q.extra.k]?': '+A[q.extra.k]:''):''):(A[q.k]||'');
+const campos=()=>{const o={};vis().filter(q=>q.type!=='sum').forEach(q=>{o[q.k]=q.type==='opt'?(A[q.k]!=null?q.o[A[q.k]]:''):(A[q.k]||'');if(q.extra)o[q.extra.k]=A[q.k]===q.extra.on?(A[q.extra.k]||''):''});return o};
+const envio=()=>HOJA?HOJA+'?'+new URLSearchParams(campos()).toString():'https://wa.me/'+WA_CONF+'?text='+encodeURIComponent(txt());
+const txt=()=>'Confirmación boda Celia y Jorge\n'+vis().filter(q=>q.type!=='sum').map(q=>'• '+q.t+' '+(val(q)||'—')).join('\n');
+function render(){const v=vis(),q=v[cur];$('#err').textContent='';
+ $('#pb').style.width=(cur/(v.length-1)*100)+'%';
+ let h=`<div class="q"><h3>${q.t}</h3>${q.h?`<p class="help">${q.h}</p>`:''}`;
+ if(q.type==='text')h+=`<input type="text" id="in" autocomplete="name" placeholder="${q.ph}" value="${esc(A[q.k]||'')}">`;
+ if(q.type==='area')h+=`<textarea id="in" placeholder="${q.ph}">${esc(A[q.k]||'')}</textarea>`;
+ if(q.type==='opt')h+=`<div class="opts">${q.o.map((o,i)=>`<button type="button" class="opt" data-i="${i}" aria-pressed="${A[q.k]===i}">${o}</button>`).join('')}</div>`;
+ if(q.extra&&A[q.k]===q.extra.on)h+=`<div class="extra"><label for="in">${q.extra.l}</label><input type="text" id="in" placeholder="${q.extra.ph}" value="${esc(A[q.extra.k]||'')}"></div>`;
+ if(q.type==='sum')h+=`<ul class="sum">${v.filter(x=>x.type!=='sum').map(x=>`<li><span>${x.t}</span><b>${esc(val(x)||'—')}</b></li>`).join('')}</ul>
+  <button type="button" class="btn send" id="send">Enviar</button>`;
+ qs.innerHTML=h+'</div>';
+ const sd=$('#send');if(sd)sd.addEventListener('click',async()=>{sd.disabled=true;sd.textContent='Enviando…';try{await fetch(envio(),{mode:'no-cors'});qs.innerHTML=`<div class="ok q"><h3>¡Gracias${A.nombre?', '+esc(A.nombre.split(' ')[0]):''}!</h3><p>Hemos recibido ${PL()?'vuestra':'tu'} respuesta.</p></div>`;$('#back').style.visibility='hidden';$('#pb').style.width='100%'}catch(e){sd.disabled=false;sd.textContent='Enviar';$('#err').textContent='No se ha podido enviar. Comprueba la conexión e inténtalo de nuevo.'}});
+ $('#back').style.visibility=cur?'visible':'hidden';$('#next').style.display=q.type==='sum'?'none':'';
+ qs.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.i;A[q.k]=i;render();
+  if(q.extra&&i===q.extra.on){$('#in').focus();return}setTimeout(()=>{cur++;render()},220)}));
+ const inp=$('#in'),key=q.extra?q.extra.k:q.k;if(inp){inp.addEventListener('input',()=>{A[key]=inp.value});if(cur&&!q.extra)inp.focus({preventScroll:true})}}
+$('#f').addEventListener('submit',e=>{e.preventDefault();const q=vis()[cur];
+ if(q.k==='nombre'&&!(A.nombre||'').trim()){$('#err').textContent='Escribe al menos un nombre para saber quién confirma.';return}
+ if(q.type==='opt'&&A[q.k]==null){$('#err').textContent='Elige una de las opciones.';return}
+ if(q.extra&&A[q.k]===q.extra.on&&!(A[q.extra.k]||'').trim()){$('#err').textContent='Escribe el nombre y los apellidos de tu acompañante.';return}
+ cur++;render()});
+$('#back').addEventListener('click',()=>{if(cur){cur--;render()}});
+render();
+}
+</script>
+</body>
+</html>
