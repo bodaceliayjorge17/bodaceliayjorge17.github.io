@@ -359,7 +359,7 @@ const H=[
  {img:'seul.jpg',pos:'50% 100%',t:'Juntos en todo.',x:'No hemos parado de hacer la maleta. Nos hemos recorrido medio mundo… y lo mejor es todo lo que nos queda por descubrir.'},
  {img:'anillo.jpg',pos:'50% 72%',t:'Sí, quiero.',x:'Y nuestra próxima gran parada es Plasencia. El kilómetro cero de una nueva etapa que estamos deseando empezar juntos.'}];
 const hs=$('#hist');
-hs.innerHTML=H.map(h=>`<article class="cap"><div class="ph">${h.img&&h.big?`<span class="kmb">${h.big}</span>`:''}${h.img?`<img src="${h.img}" alt="${h.t}" loading="lazy" style="object-position:${h.pos}">`:`<span class="big">${h.big||''}</span>`}</div><div class="tx"><h3>${h.t}</h3><p>${h.x}</p></div></article>`).join('');
+hs.innerHTML=H.map(h=>`<article class="cap"><div class="ph">${h.img&&h.big?`<span class="kmb">${h.big}</span>`:''}${h.img?`<img src="${h.img}" alt="${h.t}" loading="lazy" style="object-position:${h.pos}">`:`<span class="big">${h.big||''}</span>`}</div><div class="tx"><p>${h.x}</p></div></article>`).join('');
 $('#dots').innerHTML=H.map(()=>'<i></i>').join('');
 const caps=[...hs.children],dts=[...$('#dots').children];let hi=0;
 const go=i=>{hi=Math.max(0,Math.min(caps.length-1,i));hs.scrollTo({left:caps[hi].offsetLeft-hs.offsetLeft-(hs.clientWidth-caps[hi].clientWidth)/2,behavior:'smooth'})};
