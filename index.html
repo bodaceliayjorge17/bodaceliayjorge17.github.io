@@ -357,7 +357,7 @@ const H=[
  {img:'origen.jpg',pos:'45% 30%',t:'Inicio.',x:'Todo empezó cuando hacer 1.000 kilómetros solo para pasar la tarde juntos nos parecía lo más normal del mundo.'},
  {img:'moto.jpg',pos:'50% 58%',t:'Nosotros.',x:'Han sido años de auténtica montaña rusa, aprendizaje y cambios. Siempre de la mano, cuidándonos el uno al otro.'},
  {img:'seul.jpg',pos:'50% 100%',t:'Juntos en todo.',x:'No hemos parado de hacer la maleta. Nos hemos recorrido medio mundo… y lo mejor es todo lo que nos queda por descubrir.'},
- {img:'anillo.jpg',pos:'50% 72%',t:'Sí, quiero.',x:'Y nuestra próxima gran parada es Plasencia. El kilómetro cero de una nueva etapa que estamos deseando empezar juntos.'}];
+ {img:'anillo.jpg',pos:'50% 72%',t:'Sí, quiero.',x:'Y por fin, dimos el gran paso. Nuestra próxima gran parada es Plasencia. El kilómetro cero de una nueva etapa que estamos deseando empezar juntos.'}];
 const hs=$('#hist');
 hs.innerHTML=H.map(h=>`<article class="cap"><div class="ph">${h.img&&h.big?`<span class="kmb">${h.big}</span>`:''}${h.img?`<img src="${h.img}" alt="${h.t}" loading="lazy" style="object-position:${h.pos}">`:`<span class="big">${h.big||''}</span>`}</div><div class="tx"><p>${h.x}</p></div></article>`).join('');
 $('#dots').innerHTML=H.map(()=>'<i></i>').join('');
