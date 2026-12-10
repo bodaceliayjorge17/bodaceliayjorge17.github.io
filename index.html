@@ -32,7 +32,7 @@ h2{font:400 clamp(32px,6vw,48px)/1.05 Gloock,Georgia,serif;margin:0 0 .4em;text-
 .rv.izq{transform:translateX(-70px)}.rv.der{transform:translateX(70px)}.rv.zoom{transform:scale(.85)}.rv.on.izq,.rv.on.der,.rv.on.zoom{transform:none}
 .rv.wipe{clip-path:inset(0 0 100% 0);transform:none;transition-delay:.35s}.rv.wipe.on{clip-path:inset(0)}
 .rv{transition-property:opacity,transform,clip-path,filter}
-.rv.fx-blur{transform:scale(1.04);filter:blur(14px);transition-duration:.55s}.rv.fx-blur.on{filter:none;transform:none}
+.rv.fx-blur{transform:scale(1.04);filter:blur(14px);transition-duration:.8s}.rv.fx-blur.on{filter:none;transform:none}
 .rv.fx-drop{transform:translateY(-70px)}
 .rv.fx-flip{transform:perspective(900px) rotateX(28deg) translateY(30px);transform-origin:50% 0}
 .rv.fx-pop{transform:scale(.6)}.rv.fx-pop.on{transform:none;transition-timing-function:cubic-bezier(.3,1.5,.5,1)}
@@ -52,11 +52,11 @@ a.btn{display:inline-flex;align-items:center;gap:8px;padding:0 24px;text-decorat
 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:32% 30%;transform:scale(1.08);animation:zoom 9s ease-out forwards}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,14,5,0) 30%,rgba(25,14,5,.45) 55%,rgba(25,14,5,.85) 100%)}
 .hero .in{position:relative;z-index:1;text-shadow:0 2px 18px rgba(0,0,0,.35)}
-.hero .in>*{opacity:0;animation:up .6s cubic-bezier(.2,.7,.2,1) forwards}.hero .in>:nth-child(1){animation-delay:.05s}.hero .in>:nth-child(2){animation-delay:.15s}.hero .in>:nth-child(3){animation-delay:.3s}.hero .in>:nth-child(4){animation-delay:.4s}.hero .in>:nth-child(5){animation-delay:.55s}.hero .in>:nth-child(6){animation-delay:.7s}
+.hero .in>*{opacity:0;animation:up .8s cubic-bezier(.2,.7,.2,1) forwards}.hero .in>:nth-child(1){animation-delay:.1s}.hero .in>:nth-child(2){animation-delay:.25s}.hero .in>:nth-child(3){animation-delay:.4s}.hero .in>:nth-child(4){animation-delay:.5s}.hero .in>:nth-child(5){animation-delay:.6s}.hero .in>:nth-child(6){animation-delay:.7s}
 .desliza{display:inline-grid;justify-items:center;gap:6px;margin-top:20px;color:#fff;text-decoration:none;font:600 18px Figtree,sans-serif;letter-spacing:.01em}
 .desliza span{width:22px;height:22px;border-right:3px solid #f4c78a;border-bottom:3px solid #f4c78a;transform:rotate(45deg);animation:baja 1.5s ease-in-out infinite}
 @keyframes baja{0%,100%{transform:translateY(-4px) rotate(45deg);opacity:.6}50%{transform:translateY(6px) rotate(45deg);opacity:1}}
-.hero .tabs{position:absolute;top:14px;left:0;right:0;z-index:2;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:0 12px;opacity:0;animation:fadein .5s forwards}
+.hero .tabs{position:absolute;top:14px;left:0;right:0;z-index:2;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:0 12px;opacity:0;animation:fadein .8s forwards}
 .hero .tabs a{display:flex;align-items:center;min-height:40px;padding:0 12px;border:1.5px solid rgba(255,255,255,.9);border-radius:8px;color:#fff;text-decoration:none;font:600 14px Figtree,sans-serif;letter-spacing:.02em;background:rgba(30,18,8,.28);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);text-shadow:none}
 .hero .tabs a:hover,.hero .tabs a:focus-visible{background:var(--ocre);border-color:var(--ocre)}
 button.send{border:0;color:#fff;display:flex;align-items:center}
